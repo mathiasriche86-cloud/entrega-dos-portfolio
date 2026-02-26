@@ -1,0 +1,22 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Carpetas de editores / IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
+
+# Dependencias 
+node_modules/
+
+# Archivos de entorno
+.env
+
+# Carpetas de build 
+dist/
+build/
